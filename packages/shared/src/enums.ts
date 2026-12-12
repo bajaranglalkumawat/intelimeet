@@ -1,0 +1,62 @@
+export const MEETING_STATUS = {
+  SCHEDULED: 'SCHEDULED',
+  LIVE: 'LIVE',
+  COMPLETED: 'COMPLETED',
+  CANCELLED: 'CANCELLED',
+} as const;
+export type MeetingStatus = (typeof MEETING_STATUS)[keyof typeof MEETING_STATUS];
+
+export const TASK_STATUS = {
+  TODO: 'TODO',
+  IN_PROGRESS: 'IN_PROGRESS',
+  COMPLETED: 'COMPLETED',
+  CANCELLED: 'CANCELLED',
+} as const;
+export type TaskStatus = (typeof TASK_STATUS)[keyof typeof TASK_STATUS];
+
+export const TASK_PRIORITY = {
+  LOW: 'LOW',
+  MEDIUM: 'MEDIUM',
+  HIGH: 'HIGH',
+  URGENT: 'URGENT',
+} as const;
+export type TaskPriority = (typeof TASK_PRIORITY)[keyof typeof TASK_PRIORITY];
+
+export const INVITATION_STATUS = {
+  PENDING: 'PENDING',
+  ACCEPTED: 'ACCEPTED',
+  REJECTED: 'REJECTED',
+  EXPIRED: 'EXPIRED',
+} as const;
+export type InvitationStatus = (typeof INVITATION_STATUS)[keyof typeof INVITATION_STATUS];
+
+export const NOTIFICATION_TYPE = {
+  MEETING_INVITATION: 'MEETING_INVITATION',
+  MEETING_REMINDER: 'MEETING_REMINDER',
+  MEETING_STARTING: 'MEETING_STARTING',
+  TASK_ASSIGNED: 'TASK_ASSIGNED',
+  TASK_DUE: 'TASK_DUE',
+  TASK_COMPLETED: 'TASK_COMPLETED',
+  ORGANIZATION_INVITATION: 'ORGANIZATION_INVITATION',
+  MENTION: 'MENTION',
+  SYSTEM: 'SYSTEM',
+} as const;
+export type NotificationType = (typeof NOTIFICATION_TYPE)[keyof typeof NOTIFICATION_TYPE];
+
+export const RECORDING_STATUS = {
+  PENDING: 'PENDING',
+  PROCESSING: 'PROCESSING',
+  READY: 'READY',
+  FAILED: 'FAILED',
+} as const;
+export type RecordingStatus = (typeof RECORDING_STATUS)[keyof typeof RECORDING_STATUS];
+
+export const PROCESSING_STATUS = {
+  IDLE: 'IDLE',
+  QUEUED: 'QUEUED',
+  PROCESSING: 'PROCESSING',
+  COMPLETED: 'COMPLETED',
+  FAILED: 'FAILED',
+  NOT_CONFIGURED: 'NOT_CONFIGURED',
+} as const;
+export type ProcessingStatus = (typeof PROCESSING_STATUS)[keyof typeof PROCESSING_STATUS];
